@@ -2,16 +2,17 @@
 
 # ✈️ PilotPing
 
-### Your flight companion, even when you're away from the cockpit.
+### Your cockpit. Connected.
 
-**Flight monitoring · IVAO & VATSIM alerts · Landing analysis · Flight history**
+**Flight monitoring · 3D Approach Replay · Runway Touchdown Map · IVAO & VATSIM Telegram/Discord alerts · 10 Languages**
 
 [![Latest release](https://img.shields.io/github/v/release/erencevikk/PilotPing?style=flat-square&label=Latest%20release)](https://github.com/erencevikk/PilotPing/releases/latest)
 ![Windows](https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square)
 ![MSFS](https://img.shields.io/badge/MSFS-2020%20%7C%202024-1465A3?style=flat-square)
 ![X-Plane](https://img.shields.io/badge/X--Plane%2012-Experimental-orange?style=flat-square)
+![Languages](https://img.shields.io/badge/Languages-10-10B981?style=flat-square)
 
-**[⬇ Download Windows Installer](https://github.com/erencevikk/PilotPing/releases/download/v1.1.1/PilotPing-v1.1.1-Setup.exe)** · **[📦 Download Portable ZIP](https://github.com/erencevikk/PilotPing/releases/download/v1.1.1/PilotPing-v1.1.1-Portable.zip)**
+**[⬇ Download Windows Installer (v1.2.4)](https://github.com/erencevikk/PilotPing/releases/download/v1.2.4/PilotPing-v1.2.4-Setup.exe)** · **[📦 Download Portable ZIP (v1.2.4)](https://github.com/erencevikk/PilotPing/releases/download/v1.2.4/PilotPing-v1.2.4-Portable.zip)**
 
 [Latest Release](https://github.com/erencevikk/PilotPing/releases/latest) · [Report a Bug](https://github.com/erencevikk/PilotPing/issues/new) · [Türkçe ↓](#türkçe)
 
@@ -19,134 +20,56 @@
 
 ---
 
-## 🌍 English
+## English
 
-### Meet PilotPing
+PilotPing (`v1.2.4`) is a free Windows x64 desktop companion by **Eren Çevik** for flight-simulator pilots (**MSFS 2020 / MSFS 2024**, plus experimental **X-Plane 12**) who want local flight records, 3D approach & landing analysis, and optional Telegram or Discord alerts when away from the cockpit.
 
-[Watch the PilotPing demo on YouTube (in Turkish, with Turkish captions)](https://youtu.be/O55r6WOE1uM)
+### ✨ What's Included
 
-PilotPing is a **Windows flight simulation companion** for Microsoft Flight Simulator 2020 & 2024. Stay informed of supported IVAO/VATSIM messages, configure Away and Present notifications, and review locally recorded flights and landings.
+- **Streamlined 4-Tab Interface & 10 Languages:** `Dashboard`, `Flight Plan`, `Flights`, and `Settings` (Quick Setup + collapsible Advanced Settings), with `Event History` and `Diagnostics` under `More ▾`. Defaults to English on first launch with live switching across **English, Turkish, German, Spanish, French, Portuguese (Brazil), Italian, Polish, Russian, and Simplified Chinese**.
+- **3D Approach Replay (A320/B737 Model):** Open an interactive 3D replay directly from any Flight Report with real Pitch/Bank/Heading attitudes, scaled runway & approach lighting, 3D glidepath track, playback speed controls, and **Chase / Tower / Threshold** cameras.
+- **Runway Touchdown Map, Bounce Counter & Frame-Rate Capture:** Top-down runway visualization showing threshold distance, centerline offset, ideal TDZ zone, bounce detection badge, and touchdown G-load measured around confirmed contact (including `ACCELERATION BODY Y` fusion for aircraft like the PMDG 737).
+- **Flight Logbook, 3D Captain Medals & Ranks:** Local flight history with Zulu & arrival local times, 7-component landing scoring, 2D approach replay, 1-click PNG landing report card export, 3D Captain medals (*Precision*, *Safe Flight*, *Wind Master*, *Online Captain*, *Perfect*), clean flight streaks, and 3D Captain ranks (*Cadet Pilot*, *First Officer*, *Line Captain*, *Check Airman*).
+- **Telegram & Discord Mobile Alerts:** Guided 3-step Telegram setup wizard (automatic BotFather token pickup + pairing) and bot-free Discord Relay (`Off` / `Backup` / `Always` modes) with private threads.
+- **Quiet Present Defaults, 3D Corner Notices & Streamer Mode:** 3D corner notifications and cockpit EFB chimes are opt-in and stay quiet while **Present**; **Streamer Privacy Guard** masks sensitive IDs, tokens, and message contents.
+- **Mini HUD & Live Route Map:** Movable Mini HUD overlay with position memory, opacity slider, and `Smart` / `Fixed` / `Alerts only` modes, plus SimBrief auto-fetch, live in-app Route & ATC Radar preview, waypoint/TOD reminders, and experimental MSFS AutoPause.
 
-It is a companion, **not a replacement for your ATC client or pilot responsibilities**. Features depend on available simulator telemetry, compatible network clients and your setup.
+### Setup
 
-### ✨ Features
+1. Run `PilotPing-v1.2.4-Setup.exe` or extract the portable ZIP into its own folder (.NET 8 runtime, x64 `SimConnect.dll`, and `PilotPing.Vpilot.dll` are included). Verify the SHA-256 checksum from the matching release.
+2. Start your simulator and PilotPing. The first-run wizard lets you choose your language, MSFS/Windows startup, SimBrief ID, and launch Telegram or Discord setup.
+3. Customize **3D corner notifications**, **cockpit EFB chimes**, **Mini HUD**, and **Present** filters in **Settings**.
+4. After landing, open **Flights** (or click the top **Landing Report Ready** banner) for your 3D Approach Replay, Runway Touchdown Map, 3D medals/ranks, and PNG card export.
 
-| Feature | Description |
-| :-- | :-- |
-| 📩 **IVAO & VATSIM alerts** | Optional Telegram or Discord notifications for supported IVAO Altitude and VATSIM vPilot messages. |
-| 💬 **Discord** | Link Discord in Settings to get alerts in your own private thread on the [PilotPing Discord server](https://discord.gg/j4GzN9q7Ty). No bot token needed. |
-| 🧑‍✈️ **Away / Present** | Automatic and manual modes with configurable alerts. |
-| 🛫 **Flight monitoring** | Selected flight event monitoring and manual top-of-descent reminders. Experimental, off-by-default automatic MSFS pause before the manual TOD. |
-| 🗺️ **SimBrief** | Optional planned-route import. |
-| 🛬 **Landing analysis** | Recorded landing metrics and 2D replay when enough data exists. |
-| 📒 **Flight history** | Local flight log with CSV/JSON export. |
-| 🌐 **Bilingual** | English and Turkish interface. |
+[Detailed setup](INSTALLATION.md) · [Known limits](KNOWN_LIMITATIONS.md) · [Privacy and security](SECURITY.md) · [Attribution](THIRD_PARTY.md) · [MIT license](LICENSE)
 
-### ⬇ Download v1.1.1
+### Screenshots
 
-**What’s new in v1.1.1.** Easier Telegram setup: Settings → Telegram → Start Telegram setup walks you through BotFather with copy buttons, picks up the bot token as soon as you copy it and pairs your account; a video guide is one click away. Logbook times are now in Zulu (UTC), and the landing also shows the arrival airport's local time. v1.1.0 brought alerts on Discord: Settings → Discord → Link Discord gives you a private thread on the [PilotPing Discord server](https://discord.gg/j4GzN9q7Ty). ⚠️ **Automatic pause is still experimental** and not verified in a live MSFS session. It is off by default. Stay near the computer, watch your descent, do not use it online, and resume inside MSFS if the sim stays paused.
-
-| Package | Download |
-| :-- | :-- |
-| Windows Installer (.exe) | **[Install PilotPing](https://github.com/erencevikk/PilotPing/releases/download/v1.1.1/PilotPing-v1.1.1-Setup.exe)** |
-| Portable (.zip) | [Portable ZIP](https://github.com/erencevikk/PilotPing/releases/download/v1.1.1/PilotPing-v1.1.1-Portable.zip) |
-| Checksums | [SHA-256](https://github.com/erencevikk/PilotPing/releases/download/v1.1.1/PilotPing-v1.1.1-SHA256SUMS.txt) |
-| Source archive | [Source ZIP](https://github.com/erencevikk/PilotPing/releases/download/v1.1.1/PilotPing-v1.1.1-Source.zip) |
-
-Use the **[latest releases page](https://github.com/erencevikk/PilotPing/releases/latest)** for updates.
-
-### 🚀 Quick Start
-
-1. Run the installer, or extract Portable ZIP and launch `PilotPing.exe`.
-2. Launch MSFS 2020/2024 and check the simulator connection in PilotPing.
-3. Configure notification preferences and optional integrations in Settings.
-4. For Telegram alerts, click Settings → Telegram → Start Telegram setup and follow the three steps. For Discord alerts, use Settings → Discord → Link Discord.
-5. If using IVAO or VATSIM, test client message detection before relying on notifications.
-6. Review flight history and landing data after your flight.
-
-Both Windows packages include the x64 SimConnect client.
-
-### 🧩 Compatibility
-
-| Simulator / Integration | Support | Notes |
-| :-- | :-- | :-- |
-| MSFS 2020 | ✅ Supported | SimConnect on Windows |
-| MSFS 2024 | ✅ Supported | SimConnect on Windows |
-| IVAO Altitude | ✅ Supported integration | Supported messages and client setup required |
-| VATSIM vPilot | ✅ Supported integration | Supported messages and client setup required |
-| VATSIM xPilot / swift | Client detection only | Telegram message forwarding is unavailable for these clients |
-| Telegram | ✅ Optional | Requires user configuration |
-| Discord | ✅ Optional (new) | Link in Settings; private thread on the PilotPing server |
-| SimBrief | ✅ Optional | Planned-route import |
-| X-Plane 12.1.1+ | 🧪 Experimental | Basic telemetry, feature coverage more limited than MSFS |
-
-**X-Plane:** Uses the X-Plane Web API for basic parameters such as altitude, speed, position and fuel. Aircraft-specific autopilot status detection is available for ToLiss and Zibo. Select **Settings → Simulator → X-PLANE**, then check **Diagnostics**.
-
-### 🔔 Updates, Privacy & Support
-
-- **Updates:** Follow [GitHub Releases](https://github.com/erencevikk/PilotPing/releases/latest). Do not assume unattended auto-update.
-- **Privacy:** Flight history is stored locally. If Telegram or Discord alerts are enabled, configured alert content is transmitted through Telegram or through the PilotPing relay to Discord (the relay does not store message contents).
-- **Community:** [Join the PilotPing Discord](https://discord.gg/j4GzN9q7Ty) for help, landings and announcements.
-- **Support:** [Open an issue](https://github.com/erencevikk/PilotPing/issues/new) with app version, simulator version and steps to reproduce. Remove tokens, chat IDs and other secrets from logs.
-- **Verification:** Compare downloaded package checksums against the official SHA-256 file.
+![PilotPing Flight Dashboard](docs/screenshots/dashboard-demo.png)
+![PilotPing Flight Report and Runway Touchdown Map](docs/screenshots/landing-demo.png)
+![PilotPing 3D Approach Replay](docs/screenshots/landing-replay-3d-demo.png)
+![PilotPing 3D Captain Medals and Ranks](docs/screenshots/stats-ranks-demo.png)
 
 ---
 
-## 🇹🇷 Türkçe
+## Türkçe
 
-### PilotPing nedir?
+PilotPing (`v1.2.4`), **Eren Çevik** tarafından **MSFS 2020 / MSFS 2024** (ve deneysel **X-Plane 12**) pilotları için geliştirilen ücretsiz bir Windows x64 uçuş yardımcısıdır. Uçuşları yerel olarak kaydeder, 3B yaklaşma/iniş analizi sunar ve bilgisayar başında olmadığınızda (`Away`) isteğe bağlı Telegram veya Discord uyarıları gönderir.
 
-[PilotPing tanıtımını ve Telegram bildirim demosunu YouTube’da izle](https://youtu.be/O55r6WOE1uM)
+### ✨ Öne Çıkan Özellikler
 
-PilotPing, **Microsoft Flight Simulator 2020 ve 2024** için geliştirilmiş bir Windows uçuş yardımcı uygulamasıdır. Desteklenen IVAO/VATSIM mesajlarını takip etme, Away/Present bildirimleri, uçuş geçmişi ve iniş analizi özelliklerini tek yerde toplar.
+- **Sadeleştirilmiş 4 Sekmeli Arayüz & 10 Dil Desteği:** `Uçuş Paneli`, `Rota & TOD`, `Uçuşlar` ve `Ayarlar` (Hızlı Kurulum + daraltılabilir Gelişmiş Ayarlar). `Olay Geçmişi` ve `Tanılama` `Diğer ▾` menüsü altındadır. **İngilizce, Türkçe, Almanca, İspanyolca, Fransızca, Brezilya Portekizcesi, İtalyanca, Lehçe, Rusça ve Basitleştirilmiş Çince** dillerini destekler.
+- **3D Yaklaşma Tekrarı (A320/B737 Modeli):** Uçuş Karnesi içinden gerçek Pitch/Bank/Heading açıları, ölçekli 3B pist ve yaklaşma ışıkları, 3B süzülme izi ve **Takip / Kule / Pist Başı** kameralarıyla etkileşimli 3B yaklaşma tekrarı açılabilir.
+- **Pist Temas Haritası, Sıçrama (Bounce) Sayacı & Hassas G Ölçümü:** Eşik mesafesi, merkez hattı sapması, ideal TDZ bölgesi ve sıçrama rozetiyle üstten pist temas haritası. PMDG 737 gibi uçaklar dâhil `ACCELERATION BODY Y` ile doğru temas darbe G'si hesaplanır.
+- **Uçuşlar, 3B Kaptan Madalyaları & Rütbeleri:** Zulu + varış yerel saati, 7 bileşenli iniş puanlaması, 2B yaklaşma tekrarı, tek tıkla PNG iniş karnesi kartı, 3B madalyalar (*Hassas İniş*, *Güvenli Uçuş*, *Rüzgâr Ustası*, *Online Kaptan*, *Kusursuz Uçuş*), temiz seri sayacı ve 3B kaptan rütbeleri (*Öğrenci Pilot*, *Yardımcı Pilot*, *Hat Kaptanı*, *Baş Kaptan*).
+- **Telegram & Discord Mobil Bildirimleri:** 3 adımlı otomatik Telegram kurulum sihirbazı ve bot token gerektirmeyen Discord Relay (`Kapalı` / `Yedek` / `Her zaman` modları).
+- **Sessiz `Present` Varsayılanları, 3B Köşe Bildirimleri & Yayıncı Modu:** Kokpit sesleri ve 3B köşe bildirimleri yeni kurulumlarda isteğe bağlı/kapalı başlar; bilgisayar başındayken (`Present`) rutin popuplar çıkmaz. Yayıncı modu hassas bilgileri gizler.
+- **Mini HUD & Canlı Rota Haritası:** Konum hafızalı ve opaklık ayarlı Mini HUD, otomatik SimBrief çekimi, canlı Rota & ATC Radarı önizlemesi, waypoint/TOD hatırlatmaları ve deneysel MSFS AutoPause.
 
-PilotPing, ATC istemcisinin ya da pilotun uçuşu takip etme sorumluluğunun yerine geçmez. Özelliklerin kapsamı simülatör verilerine, desteklenen istemcilere ve yapılandırmaya bağlıdır.
+### Kurulum
 
-### ✨ Özellikler
+1. `PilotPing-v1.2.4-Setup.exe` kurulumunu çalıştırın veya taşınabilir ZIP’i ayrı bir klasöre açın (.NET 8, x64 `SimConnect.dll` ve `PilotPing.Vpilot.dll` pakete dahildir). İlgili sürümdeki SHA-256 özetiyle doğrulayın.
+2. İlk kurulum sihirbazından dilinizi, MSFS/Windows başlangıcını, SimBrief ID’nizi ve Telegram/Discord kurulumunu başlatın.
+3. İnişten sonra **Uçuşlar** sekmesinden (veya üstteki **İniş Raporu Hazır** bandından) 3D Yaklaşma Tekrarı, Pist Temas Haritası, 3B madalyalar ve PNG karnenizi inceleyin.
 
-| Özellik | Açıklama |
-| :-- | :-- |
-| 💬 **Discord** | Ayarlar'dan Discord'u bağla; uyarılar [PilotPing Discord sunucusunda](https://discord.gg/j4GzN9q7Ty) sana özel başlığa gelsin. Bot token gerekmez. |
-| 📩 **IVAO ve VATSIM uyarıları** | Desteklenen IVAO Altitude ve VATSIM vPilot mesajları için isteğe bağlı Telegram veya Discord bildirimi. xPilot ve swift algılanabilir, ancak bu istemcilerden Telegram’a mesaj aktarımı desteklenmiyor. |
-| 🧑‍✈️ **Away / Present** | Otomatik ve manuel pilot varlığı yönetimi. |
-| 🛫 **Uçuş takibi** | Seçili uçuş olayları ve manuel TOD hatırlatmaları. Deneysel, varsayılan kapalı otomatik MSFS durdurma. |
-| 🗺️ **SimBrief** | İsteğe bağlı planlanan rota aktarımı. |
-| 🛬 **İniş analizi** | Kaydedilen iniş ölçümleri ve veri mevcutsa 2D tekrar. |
-| 📒 **Uçuş geçmişi** | Yerel kayıtlar ve CSV/JSON dışa aktarma. |
-| 🌐 **Dil desteği** | Türkçe / İngilizce arayüz. |
-
-### ⬇ İndir v1.1.1
-
-**v1.1.1’de yenilikler.** Daha kolay Telegram kurulumu: Ayarlar → Telegram → Telegram kurulumunu başlat; sihirbaz kopyala düğmeleriyle BotFather'da botunu oluşturmanı sağlar, kopyaladığın token'ı kendisi yakalar ve hesabını eşleştirir. Videolu anlatım bir tık uzakta. Seyir defterindeki saatler artık Zulu (UTC); inişin yanında inilen meydanın yerel saati de yazar. v1.1.0 ile gelen Discord uyarıları: Ayarlar → Discord → Discord'u bağla, [PilotPing Discord sunucusunda](https://discord.gg/j4GzN9q7Ty) sana özel başlık. Türkiye'de Discord için VPN gerekebilir. ⚠️ **Otomatik durdurma hâlâ deneyseldir**, gerçek MSFS oturumunda doğrulanmadı. Varsayılan olarak kapalıdır. Bilgisayarın yakınında ol, alçalışı takip et, online uçuşta kullanma; sim duraklatılmış kalırsa MSFS içinden devam ettir.
-
-**[Windows Kurulum Dosyası (.exe)](https://github.com/erencevikk/PilotPing/releases/download/v1.1.1/PilotPing-v1.1.1-Setup.exe)** · **[Portable ZIP](https://github.com/erencevikk/PilotPing/releases/download/v1.1.1/PilotPing-v1.1.1-Portable.zip)** · **[En Güncel Sürüm](https://github.com/erencevikk/PilotPing/releases/latest)**
-
-### 🚀 Kurulum
-
-1. `PilotPing-v1.1.1-Setup.exe` kurulum dosyasını çalıştır veya Portable ZIP’i bir klasöre çıkarıp içindeki `PilotPing.exe` dosyasını aç.
-2. MSFS 2020/2024'ü başlat ve simülatör bağlantısını denetle.
-3. Ayarlar'dan dili, bildirimleri ve isteğe bağlı entegrasyonları yapılandır.
-4. Telegram bildirimleri için Ayarlar → Telegram → Telegram kurulumunu başlat'a bas ve üç adımı izle. Discord için Ayarlar → Discord → Discord'u bağla.
-5. IVAO/VATSIM mesaj algılamasını gerçek uçuş öncesinde test et.
-6. Uçuş bittiğinde uçuş geçmişini ve iniş analizini incele.
-
-**Deneysel X-Plane 12.1.1+ desteği:** X-Plane Web API üzerinden temel telemetriyi okur. ToLiss ve Zibo için uçağa özel otopilot durumu algılama desteği vardır. **Ayarlar → Simülatör → X-PLANE** bölümünü seç ve **Tanılama** ekranından doğrula. Telemetri kapsamı MSFS'ten daha sınırlıdır.
-
-### 🛠 Güncellemeler ve Destek
-
-- [Yeni sürümler ve değişiklikler](https://github.com/erencevikk/PilotPing/releases/latest)
-- [PilotPing Discord sunucusu](https://discord.gg/j4GzN9q7Ty)
-- [Hata bildir / özellik öner](https://github.com/erencevikk/PilotPing/issues/new)
-- [İndirme dosyalarının SHA-256 doğrulaması](https://github.com/erencevikk/PilotPing/releases/download/v1.1.1/PilotPing-v1.1.1-SHA256SUMS.txt)
-
-Uçuş kayıtları yerel saklanır. Telegram veya Discord etkinse seçtiğin bildirim içerikleri Telegram üzerinden ya da PilotPing aktarma sunucusu aracılığıyla Discord'a iletilir (aktarma sunucusu mesaj içeriklerini saklamaz). Hata raporlarında bot tokenı, Chat ID veya özel bilgi paylaşma.
-
----
-
-<div align="center">
-
-**Developed by Eren Çevik** · Built for the flight simulation community
-
-[Download](https://github.com/erencevikk/PilotPing/releases/latest) · [Feedback](https://github.com/erencevikk/PilotPing/issues/new) · [Back to top ↑](#️-pilotping)
-
-</div>
+[Ayrıntılı kurulum](INSTALLATION.md) · [Bilinen sınırlamalar](KNOWN_LIMITATIONS.md) · [Gizlilik ve güvenlik](SECURITY.md)
