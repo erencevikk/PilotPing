@@ -12,7 +12,7 @@
 ![X-Plane](https://img.shields.io/badge/X--Plane%2012-Experimental-orange?style=flat-square)
 ![Languages](https://img.shields.io/badge/Languages-10-10B981?style=flat-square)
 
-**[⬇ Download Windows Installer (v1.2.4)](https://github.com/erencevikk/PilotPing/releases/download/v1.2.4/PilotPing-v1.2.4-Setup.exe)** · **[📦 Download Portable ZIP (v1.2.4)](https://github.com/erencevikk/PilotPing/releases/download/v1.2.4/PilotPing-v1.2.4-Portable.zip)**
+**[⬇ Download Windows Installer (v1.2.5)](https://github.com/erencevikk/PilotPing/releases/download/v1.2.5/PilotPing-v1.2.5-Setup.exe)** · **[📦 Download Portable ZIP (v1.2.5)](https://github.com/erencevikk/PilotPing/releases/download/v1.2.5/PilotPing-v1.2.5-Portable.zip)**
 
 [Latest Release](https://github.com/erencevikk/PilotPing/releases/latest) · [Report a Bug](https://github.com/erencevikk/PilotPing/issues/new) · [Türkçe ↓](#türkçe)
 
@@ -22,7 +22,7 @@
 
 ## English
 
-PilotPing (`v1.2.4`) is a free Windows x64 desktop companion by **Eren Çevik** for flight-simulator pilots (**MSFS 2020 / MSFS 2024**, plus experimental **X-Plane 12**) who want local flight records, 3D approach & landing analysis, and optional Telegram or Discord alerts when away from the cockpit.
+PilotPing (`v1.2.5`) is a free Windows x64 desktop companion by **Eren Çevik** for flight-simulator pilots (**MSFS 2020 / MSFS 2024**, plus experimental **X-Plane 12**) who want local flight records, 3D approach & landing analysis, and optional Telegram or Discord alerts when away from the cockpit.
 
 ### ✨ What's Included
 
@@ -36,7 +36,7 @@ PilotPing (`v1.2.4`) is a free Windows x64 desktop companion by **Eren Çevik** 
 
 ### Setup
 
-1. Run `PilotPing-v1.2.4-Setup.exe` or extract the portable ZIP into its own folder (.NET 8 runtime, x64 `SimConnect.dll`, and `PilotPing.Vpilot.dll` are included). Verify the SHA-256 checksum from the matching release.
+1. Run `PilotPing-v1.2.5-Setup.exe` or extract the portable ZIP into its own folder (.NET 8 runtime, x64 `SimConnect.dll`, and `PilotPing.Vpilot.dll` are included). Verify the SHA-256 checksum from the matching release.
 2. Start your simulator and PilotPing. The first-run wizard lets you choose your language, MSFS/Windows startup, SimBrief ID, and launch Telegram or Discord setup.
 3. Customize **3D corner notifications**, **cockpit EFB chimes**, **Mini HUD**, and **Present** filters in **Settings**.
 4. After landing, open **Flights** (or click the top **Landing Report Ready** banner) for your 3D Approach Replay, Runway Touchdown Map, 3D medals/ranks, and PNG card export.
@@ -54,7 +54,7 @@ PilotPing (`v1.2.4`) is a free Windows x64 desktop companion by **Eren Çevik** 
 
 ## Türkçe
 
-PilotPing (`v1.2.4`), **Eren Çevik** tarafından **MSFS 2020 / MSFS 2024** (ve deneysel **X-Plane 12**) pilotları için geliştirilen ücretsiz bir Windows x64 uçuş yardımcısıdır. Uçuşları yerel olarak kaydeder, 3B yaklaşma/iniş analizi sunar ve bilgisayar başında olmadığınızda (`Away`) isteğe bağlı Telegram veya Discord uyarıları gönderir.
+PilotPing (`v1.2.5`), **Eren Çevik** tarafından **MSFS 2020 / MSFS 2024** (ve deneysel **X-Plane 12**) pilotları için geliştirilen ücretsiz bir Windows x64 uçuş yardımcısıdır. Uçuşları yerel olarak kaydeder, 3B yaklaşma/iniş analizi sunar ve bilgisayar başında olmadığınızda (`Away`) isteğe bağlı Telegram veya Discord uyarıları gönderir.
 
 ### ✨ Öne Çıkan Özellikler
 
@@ -68,7 +68,7 @@ PilotPing (`v1.2.4`), **Eren Çevik** tarafından **MSFS 2020 / MSFS 2024** (ve 
 
 ### Kurulum
 
-1. `PilotPing-v1.2.4-Setup.exe` kurulumunu çalıştırın veya taşınabilir ZIP’i ayrı bir klasöre açın (.NET 8, x64 `SimConnect.dll` ve `PilotPing.Vpilot.dll` pakete dahildir). İlgili sürümdeki SHA-256 özetiyle doğrulayın.
+1. `PilotPing-v1.2.5-Setup.exe` kurulumunu çalıştırın veya taşınabilir ZIP’i ayrı bir klasöre açın (.NET 8, x64 `SimConnect.dll` ve `PilotPing.Vpilot.dll` pakete dahildir). İlgili sürümdeki SHA-256 özetiyle doğrulayın.
 2. İlk kurulum sihirbazından dilinizi, MSFS/Windows başlangıcını, SimBrief ID’nizi ve Telegram/Discord kurulumunu başlatın.
 3. İnişten sonra **Uçuşlar** sekmesinden (veya üstteki **İniş Raporu Hazır** bandından) 3D Yaklaşma Tekrarı, Pist Temas Haritası, 3B madalyalar ve PNG karnenizi inceleyin.
 
