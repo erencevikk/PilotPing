@@ -1,6 +1,6 @@
 # PilotPing (Türkçe Özet)
 
-Güncel sürüm **v1.2.4**. İlk açılışta dil seçimi (10 dil), MSFS ile otomatik başlatma, SimBrief ve Telegram/Discord hızlı bağlantıları sunulur.
+Güncel sürüm **v1.2.5**. İlk açılışta dil seçimi (10 dil), MSFS ile otomatik başlatma, SimBrief ve Telegram/Discord hızlı bağlantıları sunulur.
 
 **Your Cockpit. Connected.** Uçuş izleme, 3D yaklaşma tekrarı, pist temas haritası ve mobil uyarı yardımcısı.
 
@@ -14,7 +14,7 @@ Güncel sürüm **v1.2.4**. İlk açılışta dil seçimi (10 dil), MSFS ile oto
 
 ## Başlangıç
 
-1. `PilotPing-v1.2.4-Setup.exe` ile kurun veya taşınabilir ZIP’i ayrı bir klasöre açın (`SimConnect.dll` ve `PilotPing.Vpilot.dll` dahildir).
+1. `PilotPing-v1.2.5-Setup.exe` ile kurun veya taşınabilir ZIP’i ayrı bir klasöre açın (`SimConnect.dll` ve `PilotPing.Vpilot.dll` dahildir).
 2. İlk kurulum penceresinden veya **Ayarlar**’dan Telegram/Discord bağlantısını yapın.
 3. **Rota & TOD** sayfasında SimBrief ID girin; uygulama planı otomatik çeker, canlı rota haritasını gösterir ve son waypoint’e **100, 75, 50, 25 NM** kala uyarır.
 4. İnişten sonra **Uçuşlar** sekmesinde **✨ Örnek Rapor** ile veya kendi uçuşlarınızla 3D tekrarınızı, pist temas haritanızı ve 3B madalyalarınızı inceleyin.
