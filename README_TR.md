@@ -15,7 +15,7 @@
 
 ### 🌐 [pilotping.app](https://pilotping.app)
 
-**[⬇ Windows Kurulum (v2.0.1)](https://github.com/erencevikk/PilotPing/releases/download/v2.0.1/PilotPing-v2.0.1-Setup.exe)** · **[📦 Taşınabilir ZIP](https://github.com/erencevikk/PilotPing/releases/download/v2.0.1/PilotPing-v2.0.1-Portable.zip)** · [Sürüm notları](https://github.com/erencevikk/PilotPing/releases/latest)
+**[⬇ Windows Kurulum (v2.0.2)](https://github.com/erencevikk/PilotPing/releases/download/v2.0.2/PilotPing-v2.0.2-Setup.exe)** · **[📦 Taşınabilir ZIP](https://github.com/erencevikk/PilotPing/releases/download/v2.0.2/PilotPing-v2.0.2-Portable.zip)** · [Sürüm notları](https://github.com/erencevikk/PilotPing/releases/latest)
 
 [🇬🇧 English](README.md) · [Discord](https://discord.gg/j4GzN9q7Ty) · [flightsim.to](https://flightsim.to/addon/119569/pilotping-ivao-vatsim-alerts-and-landing-analysis) · [YouTube](https://www.youtube.com/@eren_cevik) · [Hata bildir](https://github.com/erencevikk/PilotPing/issues/new)
 
@@ -42,12 +42,14 @@
 
 | | |
 |---|---|
-| 🌐 **Web sitesi ve topluluk** | [pilotping.app](https://pilotping.app): profil, canlı harita, forum, Keşfet, Pilotlar, özel mesaj |
+| 🌐 **Web sitesi ve topluluk** | [pilotping.app](https://pilotping.app): profil, canlı harita, kulüpler, etkinlikler, Pilotlar |
 | 🎖️ **Kariyer 2.0** | 12 kaptan rütbesi, 100'den fazla madalya, VFR madalyaları, Pilot Odası |
 | 🗺️ **Pasaport** | Çevrimdışı dünya haritası, ülke bayrakları, kıta damgaları, sıradaki uçuş |
 | 🛬 **Daha iyi analiz** | Yeni puan formülü, yaklaşma ve operasyon kartı, iniş koçu |
 | 🧭 **Planlama** | METAR/TAF, VATSIM ATC, uygulama içinde SimBrief, uçuş öncesi kartı, gölge uçuş, VFR |
 | 🖥️ **Sim içinde** | MSFS araç çubuğu paneli ve EFB tablet |
+| ↩️ **Uçuş iptali** | Süren uçuşu iptal edin, 10 saniye içinde geri alın; yarım kalan uçuşları arşivleyip geri getirin |
+| 🚪 **Oyunla kapanma** | PilotPing'i MSFS açtıysa oyunla birlikte kapanır (kapatılabilir) |
 | 💾 **Verileriniz** | Yedekleme / geri yükleme, PDF uçuş defteri |
 
 ## Web sitesi · pilotping.app
@@ -59,8 +61,7 @@ PilotPing artık yalnız bir masaüstü uygulaması değil. Ücretsiz bir hesaba
 - **Profil, uçuşlar ve madalyalar** – kariyeriniz ve pasaportunuz, sizin seçtiğiniz görünürlükte.
 - **Canlı uçuş radarı** – konumunu paylaşan üyeler; uçak, aşama, IFR/VFR, ağ ve irtifa filtreleri.
 - **Birlikte uç** – grup uçuşları, etkinlikler ve aylık sıralamalı kulüpler.
-- **Forum** – her dil için ayrı.
-- **Keşfet, Pilotlar ve özel mesajlar** – diğer simcileri bulun, yazışın.
+- **Keşfet ve Pilotlar** – diğer simcileri bulun, profillerine bakın.
 - **Kontrol sizde** – hesap isteğe bağlı. Kayıt için e-posta gerekir. Neyin paylaşılacağını siz seçersiniz; uçuşu geri çekebilir, hesabı silebilirsiniz.
 
 ![PilotPing canlı uçuş radarı](docs/screenshots/v2/web-live-tr.png)
@@ -126,7 +127,7 @@ Kokpitten uzaktayken **Telegram** ya da **Discord** bildirimi: IVAO/VATSIM ileti
 ## Kurulum
 
 1. Eski PilotPing açıksa sistem tepsisinden kapatın.
-2. `PilotPing-v2.0.1-Setup.exe` dosyasını çalıştırın ya da taşınabilir ZIP'i ayrı bir klasöre açın. .NET 8, x64 `SimConnect.dll` ve vPilot eklentisi pakettedir.
+2. `PilotPing-v2.0.2-Setup.exe` dosyasını çalıştırın ya da taşınabilir ZIP'i ayrı bir klasöre açın. .NET 8, x64 `SimConnect.dll` ve vPilot eklentisi pakettedir.
 3. İsterseniz dosyayı sürüm sayfasındaki SHA-256 listesiyle doğrulayın.
 4. Simülatörü ve PilotPing'i açın. İlk kurulum penceresi dil, otomatik başlatma, SimBrief ve bildirimleri sorar.
 
@@ -138,7 +139,7 @@ Uygulama çevrimdışı çalışır ve uçuş defterini bilgisayarınızda tutar
 
 ## Bilmeniz gerekenler
 
-- 2.0.1 otomatik testlerden geçiyor; son yapıyla MSFS'te **baştan sona bir canlı test uçuşu yapılmadı**. Tuhaf bir şey görürseniz [bildirin](https://github.com/erencevikk/PilotPing/issues/new).
+- 2.0.2 otomatik testlerden geçiyor; son yapıyla MSFS'te **baştan sona bir canlı test uçuşu yapılmadı**. Tuhaf bir şey görürseniz [bildirin](https://github.com/erencevikk/PilotPing/issues/new).
 - X-Plane desteği deneyseldir.
 - Alçalma öncesi otomatik durdurma deneyseldir ve kapalı gelir.
 - PilotPing yalnız uçuş simülasyonu içindir, gerçek havacılıkta kullanılmaz.
