@@ -15,7 +15,7 @@
 
 ### 🌐 [pilotping.app](https://pilotping.app)
 
-**[⬇ Windows Installer (v2.0.1)](https://github.com/erencevikk/PilotPing/releases/download/v2.0.1/PilotPing-v2.0.1-Setup.exe)** · **[📦 Portable ZIP](https://github.com/erencevikk/PilotPing/releases/download/v2.0.1/PilotPing-v2.0.1-Portable.zip)** · [Release notes](https://github.com/erencevikk/PilotPing/releases/latest)
+**[⬇ Windows Installer (v2.0.2)](https://github.com/erencevikk/PilotPing/releases/download/v2.0.2/PilotPing-v2.0.2-Setup.exe)** · **[📦 Portable ZIP](https://github.com/erencevikk/PilotPing/releases/download/v2.0.2/PilotPing-v2.0.2-Portable.zip)** · [Release notes](https://github.com/erencevikk/PilotPing/releases/latest)
 
 [🇹🇷 Türkçe](#türkçe) · [Discord](https://discord.gg/j4GzN9q7Ty) · [flightsim.to](https://flightsim.to/addon/119569/pilotping-ivao-vatsim-alerts-and-landing-analysis) · [YouTube](https://www.youtube.com/@eren_cevik) · [Report a bug](https://github.com/erencevikk/PilotPing/issues/new)
 
@@ -42,12 +42,14 @@
 
 | | |
 |---|---|
-| 🌐 **A website and community** | [pilotping.app](https://pilotping.app): profile, live map, forum, Discover, pilots, private messages |
+| 🌐 **A website and community** | [pilotping.app](https://pilotping.app): profile, live map, clubs, events, pilots |
 | 🎖️ **Career 2.0** | 12 Captain ranks, 100+ medals, VFR medals, Pilot Room |
 | 🗺️ **Passport** | Offline world map, country flags, continent stamps, next-flight ideas |
 | 🛬 **Better analysis** | New score formula, approach and operations card, landing coach |
 | 🧭 **Planning** | METAR/TAF, VATSIM ATC, SimBrief in the app, pre-flight card, shadow flight, VFR |
 | 🖥️ **In the sim** | Toolbar panel and EFB tablet for MSFS |
+| ↩️ **Cancel a flight** | Drop the current flight with 10 seconds to undo; archive unfinished flights and bring them back |
+| 🚪 **Closes with MSFS** | When MSFS started PilotPing, it also closes with the simulator (can be turned off) |
 | 💾 **Your data** | Backup and restore, PDF logbook |
 
 ## The website · pilotping.app
@@ -59,8 +61,7 @@ PilotPing is no longer only a desktop app. Connect it to a free account and your
 - **Profile, flights and medals** – your career and passport, visible where you choose.
 - **Live flight radar** – see members who share their position, with filters for aircraft, phase, IFR/VFR, network and altitude.
 - **Fly together** – group flights, events and clubs with a monthly club ranking.
-- **Forum** – a separate one for each language.
-- **Discover, pilots and private messages** – find other simmers and talk to them.
+- **Discover and pilots** – find other simmers and see their profiles.
 - **You stay in control** – the account is optional. Signing up needs an e-mail address. You choose what is shared, and you can withdraw a flight or delete the account.
 
 ![PilotPing live flight radar](docs/screenshots/v2/web-live.png)
@@ -126,7 +127,7 @@ When you are away from the cockpit, PilotPing can notify **Telegram** or **Disco
 ## Install
 
 1. Close an older PilotPing from the system tray.
-2. Run `PilotPing-v2.0.1-Setup.exe`, or extract the portable ZIP into its own folder. .NET 8, x64 `SimConnect.dll` and the vPilot plugin are included.
+2. Run `PilotPing-v2.0.2-Setup.exe`, or extract the portable ZIP into its own folder. .NET 8, x64 `SimConnect.dll` and the vPilot plugin are included.
 3. Optional: compare the file with the SHA-256 list on the release page.
 4. Start the simulator and PilotPing. The first-run wizard covers language, autostart, SimBrief and notifications.
 
@@ -138,7 +139,7 @@ The app works offline and keeps your logbook on your PC. Nothing goes to the web
 
 ## Good to know
 
-- 2.0.1 passes its automated tests; the final build has **not had a complete live test flight** in MSFS. Please [report anything odd](https://github.com/erencevikk/PilotPing/issues/new).
+- 2.0.2 passes its automated tests; the final build has **not had a complete live test flight** in MSFS. Please [report anything odd](https://github.com/erencevikk/PilotPing/issues/new).
 - X-Plane support is experimental.
 - Automatic pause before descent is experimental and off by default.
 - PilotPing is for flight simulation only, not for real-world aviation.
@@ -149,7 +150,7 @@ The app works offline and keeps your logbook on your PC. Nothing goes to the web
 
 **Her uçuş bir iz bırakır.** **MSFS 2020 / 2024 için ücretsiz uçuş yardımcısı (X-Plane deneysel). Artık kendi web sitesi ve pilot topluluğuyla.**
 
-**[⬇ Windows Kurulum (v2.0.1)](https://github.com/erencevikk/PilotPing/releases/download/v2.0.1/PilotPing-v2.0.1-Setup.exe)** · **[📦 Taşınabilir ZIP](https://github.com/erencevikk/PilotPing/releases/download/v2.0.1/PilotPing-v2.0.1-Portable.zip)** · 🌐 [pilotping.app](https://pilotping.app)
+**[⬇ Windows Kurulum (v2.0.2)](https://github.com/erencevikk/PilotPing/releases/download/v2.0.2/PilotPing-v2.0.2-Setup.exe)** · **[📦 Taşınabilir ZIP](https://github.com/erencevikk/PilotPing/releases/download/v2.0.2/PilotPing-v2.0.2-Portable.zip)** · 🌐 [pilotping.app](https://pilotping.app)
 
 ## İçindekiler
 
@@ -168,12 +169,14 @@ The app works offline and keeps your logbook on your PC. Nothing goes to the web
 
 | | |
 |---|---|
-| 🌐 **Web sitesi ve topluluk** | [pilotping.app](https://pilotping.app): profil, canlı harita, forum, Keşfet, Pilotlar, özel mesaj |
+| 🌐 **Web sitesi ve topluluk** | [pilotping.app](https://pilotping.app): profil, canlı harita, kulüpler, etkinlikler, Pilotlar |
 | 🎖️ **Kariyer 2.0** | 12 kaptan rütbesi, 100'den fazla madalya, VFR madalyaları, Pilot Odası |
 | 🗺️ **Pasaport** | Çevrimdışı dünya haritası, ülke bayrakları, kıta damgaları, sıradaki uçuş |
 | 🛬 **Daha iyi analiz** | Yeni puan formülü, yaklaşma ve operasyon kartı, iniş koçu |
 | 🧭 **Planlama** | METAR/TAF, VATSIM ATC, uygulama içinde SimBrief, uçuş öncesi kartı, gölge uçuş, VFR |
 | 🖥️ **Sim içinde** | MSFS araç çubuğu paneli ve EFB tablet |
+| ↩️ **Uçuş iptali** | Süren uçuşu iptal edin, 10 saniye içinde geri alın; yarım kalan uçuşları arşivleyip geri getirin |
+| 🚪 **Oyunla kapanma** | PilotPing'i MSFS açtıysa oyunla birlikte kapanır (kapatılabilir) |
 | 💾 **Verileriniz** | Yedekleme / geri yükleme, PDF uçuş defteri |
 
 ## Web sitesi · pilotping.app
@@ -185,8 +188,7 @@ PilotPing artık yalnız bir masaüstü uygulaması değil. Ücretsiz bir hesaba
 - **Profil, uçuşlar ve madalyalar** – kariyeriniz ve pasaportunuz, sizin seçtiğiniz görünürlükte.
 - **Canlı uçuş radarı** – konumunu paylaşan üyeler; uçak, aşama, IFR/VFR, ağ ve irtifa filtreleri.
 - **Birlikte uç** – grup uçuşları, etkinlikler ve aylık sıralamalı kulüpler.
-- **Forum** – her dil için ayrı.
-- **Keşfet, Pilotlar ve özel mesajlar** – diğer simcileri bulun, yazışın.
+- **Keşfet ve Pilotlar** – diğer simcileri bulun, profillerine bakın.
 - **Kontrol sizde** – hesap isteğe bağlı. Kayıt için e-posta gerekir. Neyin paylaşılacağını siz seçersiniz; uçuşu geri çekebilir, hesabı silebilirsiniz.
 
 ![PilotPing canlı uçuş radarı](docs/screenshots/v2/web-live-tr.png)
@@ -244,7 +246,7 @@ Kokpitten uzaktayken **Telegram** ya da **Discord** bildirimi: IVAO/VATSIM ileti
 ## Kurulum
 
 1. Eski PilotPing açıksa sistem tepsisinden kapatın.
-2. `PilotPing-v2.0.1-Setup.exe` dosyasını çalıştırın ya da taşınabilir ZIP'i ayrı bir klasöre açın. .NET 8, x64 `SimConnect.dll` ve vPilot eklentisi pakettedir.
+2. `PilotPing-v2.0.2-Setup.exe` dosyasını çalıştırın ya da taşınabilir ZIP'i ayrı bir klasöre açın. .NET 8, x64 `SimConnect.dll` ve vPilot eklentisi pakettedir.
 3. İsterseniz dosyayı sürüm sayfasındaki SHA-256 listesiyle doğrulayın.
 4. Simülatörü ve PilotPing'i açın. İlk kurulum penceresi dil, otomatik başlatma, SimBrief ve bildirimleri sorar.
 
@@ -256,7 +258,7 @@ Uygulama çevrimdışı çalışır ve uçuş defterini bilgisayarınızda tutar
 
 ## Bilmeniz gerekenler
 
-- 2.0.1 otomatik testlerden geçiyor; son yapıyla MSFS'te **baştan sona bir canlı test uçuşu yapılmadı**. Tuhaf bir şey görürseniz [bildirin](https://github.com/erencevikk/PilotPing/issues/new).
+- 2.0.2 otomatik testlerden geçiyor; son yapıyla MSFS'te **baştan sona bir canlı test uçuşu yapılmadı**. Tuhaf bir şey görürseniz [bildirin](https://github.com/erencevikk/PilotPing/issues/new).
 - X-Plane desteği deneyseldir.
 - Alçalma öncesi otomatik durdurma deneyseldir ve kapalı gelir.
 - PilotPing yalnız uçuş simülasyonu içindir, gerçek havacılıkta kullanılmaz.
