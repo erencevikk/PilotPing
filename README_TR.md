@@ -48,6 +48,7 @@
 | 🛬 **Daha iyi analiz** | Yeni puan formülü, yaklaşma ve operasyon kartı, iniş koçu |
 | 🧭 **Planlama** | METAR/TAF, VATSIM ATC, uygulama içinde SimBrief, uçuş öncesi kartı, gölge uçuş, VFR |
 | 🖥️ **Sim içinde** | MSFS araç çubuğu paneli ve EFB tablet |
+| ▶️ **Uçuşa başla / Uçuşu bitir** | Uçuşun kaydedilip kaydedilmediğini yazan satır ve tek düğme; kayıt yine otomatik, basmak zorunda değilsiniz |
 | ↩️ **Uçuş iptali** | Süren uçuşu iptal edin, 10 saniye içinde geri alın; yarım kalan uçuşları arşivleyip geri getirin |
 | 🚪 **Oyunla kapanma** | PilotPing'i MSFS açtıysa oyunla birlikte kapanır (kapatılabilir) |
 | 💾 **Verileriniz** | Yedekleme / geri yükleme, PDF uçuş defteri |
