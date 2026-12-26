@@ -48,6 +48,7 @@
 | 🛬 **Better analysis** | New score formula, approach and operations card, landing coach |
 | 🧭 **Planning** | METAR/TAF, VATSIM ATC, SimBrief in the app, pre-flight card, shadow flight, VFR |
 | 🖥️ **In the sim** | Toolbar panel and EFB tablet for MSFS |
+| ▶️ **Start / Finish flight** | A status line shows whether the flight is being recorded, with one button; recording stays automatic, you never have to press it |
 | ↩️ **Cancel a flight** | Drop the current flight with 10 seconds to undo; archive unfinished flights and bring them back |
 | 🚪 **Closes with MSFS** | When MSFS started PilotPing, it also closes with the simulator (can be turned off) |
 | 💾 **Your data** | Backup and restore, PDF logbook |
@@ -175,6 +176,7 @@ The app works offline and keeps your logbook on your PC. Nothing goes to the web
 | 🛬 **Daha iyi analiz** | Yeni puan formülü, yaklaşma ve operasyon kartı, iniş koçu |
 | 🧭 **Planlama** | METAR/TAF, VATSIM ATC, uygulama içinde SimBrief, uçuş öncesi kartı, gölge uçuş, VFR |
 | 🖥️ **Sim içinde** | MSFS araç çubuğu paneli ve EFB tablet |
+| ▶️ **Uçuşa başla / Uçuşu bitir** | Uçuşun kaydedilip kaydedilmediğini yazan satır ve tek düğme; kayıt yine otomatik, basmak zorunda değilsiniz |
 | ↩️ **Uçuş iptali** | Süren uçuşu iptal edin, 10 saniye içinde geri alın; yarım kalan uçuşları arşivleyip geri getirin |
 | 🚪 **Oyunla kapanma** | PilotPing'i MSFS açtıysa oyunla birlikte kapanır (kapatılabilir) |
 | 💾 **Verileriniz** | Yedekleme / geri yükleme, PDF uçuş defteri |
