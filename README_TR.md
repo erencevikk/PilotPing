@@ -15,7 +15,7 @@
 
 ### 🌐 [pilotping.app](https://pilotping.app)
 
-**[⬇ Windows Kurulum (v2.0.4)](https://github.com/erencevikk/PilotPing/releases/download/v2.0.4/PilotPing-v2.0.4-Setup.exe)** · **[📦 Taşınabilir ZIP](https://github.com/erencevikk/PilotPing/releases/download/v2.0.4/PilotPing-v2.0.4-Portable.zip)** · [Sürüm notları](https://github.com/erencevikk/PilotPing/releases/latest)
+**[⬇ Windows Kurulum (v2.0.5)](https://github.com/erencevikk/PilotPing/releases/download/v2.0.5/PilotPing-v2.0.5-Setup.exe)** · **[📦 Taşınabilir ZIP](https://github.com/erencevikk/PilotPing/releases/download/v2.0.5/PilotPing-v2.0.5-Portable.zip)** · [Sürüm notları](https://github.com/erencevikk/PilotPing/releases/latest)
 
 [🇬🇧 English](README.md) · [Discord](https://discord.gg/j4GzN9q7Ty) · [flightsim.to](https://flightsim.to/addon/119569/pilotping-ivao-vatsim-alerts-and-landing-analysis) · [YouTube](https://www.youtube.com/@eren_cevik) · [Hata bildir](https://github.com/erencevikk/PilotPing/issues/new)
 
@@ -128,7 +128,7 @@ Kokpitten uzaktayken **Telegram** ya da **Discord** bildirimi: IVAO/VATSIM ileti
 ## Kurulum
 
 1. Eski PilotPing açıksa sistem tepsisinden kapatın.
-2. `PilotPing-v2.0.4-Setup.exe` dosyasını çalıştırın ya da taşınabilir ZIP'i ayrı bir klasöre açın. .NET 8, x64 `SimConnect.dll` ve vPilot eklentisi pakettedir.
+2. `PilotPing-v2.0.5-Setup.exe` dosyasını çalıştırın ya da taşınabilir ZIP'i ayrı bir klasöre açın. .NET 8, x64 `SimConnect.dll` ve vPilot eklentisi pakettedir.
 3. İsterseniz dosyayı sürüm sayfasındaki SHA-256 listesiyle doğrulayın.
 4. Simülatörü ve PilotPing'i açın. İlk kurulum penceresi dil, otomatik başlatma, SimBrief ve bildirimleri sorar.
 
@@ -140,7 +140,7 @@ Uygulama çevrimdışı çalışır ve uçuş defterini bilgisayarınızda tutar
 
 ## Bilmeniz gerekenler
 
-- 2.0.4 otomatik testlerden geçiyor; son yapıyla MSFS'te **baştan sona bir canlı test uçuşu yapılmadı**. Tuhaf bir şey görürseniz [bildirin](https://github.com/erencevikk/PilotPing/issues/new).
+- 2.0.5 otomatik testlerden geçiyor; son yapıyla MSFS'te **baştan sona bir canlı test uçuşu yapılmadı**. Tuhaf bir şey görürseniz [bildirin](https://github.com/erencevikk/PilotPing/issues/new).
 - X-Plane desteği deneyseldir.
 - Alçalma öncesi otomatik durdurma deneyseldir ve kapalı gelir.
 - PilotPing yalnız uçuş simülasyonu içindir, gerçek havacılıkta kullanılmaz.
